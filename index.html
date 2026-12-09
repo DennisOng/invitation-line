@@ -47,7 +47,7 @@
       align-items: center;
       gap: 1.05rem;
       color: #e8d9bf;
-      font: 400 1.4rem/1.25 Georgia, serif;
+      font: 400 clamp(2.125rem, 10vw, 2.75rem)/1 Georgia, serif;
     }
 
     .contact {
@@ -161,8 +161,8 @@
     .status, .notice { margin: 0 auto; max-width: 35ch; text-wrap: pretty; }
     .status { color: var(--muted); font-size: .9375rem; }
     .status[data-error="true"] { color: #ffc1c2; }
-    .notice { color: var(--muted); font-size: .875rem; line-height: 1.5; }
-    .notice strong { color: #dce5df; font-weight: 650; }
+    .notice { max-width: 30em; color: #f3eee5b3; font-size: .6875rem; line-height: 1.5; }
+    .notice strong { font-weight: 650; }
 
     @media (max-height: 715px) {
       .invitation { gap: 1.2rem; padding-block: 1.5rem; }
